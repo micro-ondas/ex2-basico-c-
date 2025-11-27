@@ -1,0 +1,14 @@
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\EventsEx2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\EventsEx2.AssemblyInfoInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\EventsEx2.AssemblyInfo.cs
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\EventsEx2.csproj.CoreCompileInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\bin\Debug\net9.0\EventsEx2.exe
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\bin\Debug\net9.0\EventsEx2.deps.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\bin\Debug\net9.0\EventsEx2.runtimeconfig.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\bin\Debug\net9.0\EventsEx2.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\bin\Debug\net9.0\EventsEx2.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\EventsEx2.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\refint\EventsEx2.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\EventsEx2.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\EventsEx2.genruntimeconfig.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\EventsEx2\obj\Debug\net9.0\ref\EventsEx2.dll
